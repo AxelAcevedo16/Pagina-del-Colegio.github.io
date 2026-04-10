@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+h1{
+  text-align: center;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  margin-top: -100px;
+
+}
+
+body{
+    background-color: rgb(138, 184, 224);
+}
+
+header{
+    background-color: white;
+
+}
+
+.titulo-barra ul li h1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.titulo-barra h1 a:hover {
+    color: #007bff; 
+    text-decoration: none; 
+}
+
+.titulo-barra{
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 25px;
+    height: 130px;
+}
+
+.carrusel{
+    width: 100%;
+    max-width: 100%;
+    margin: 10px auto 0;
+    overflow: hidden;
+    margin-top: 100px;
+}
+
+.carrusel ul{
+    display: flex;
+    padding: 0;
+    width: 400%;
+    animation: slide 15s infinite alternate ease-in-out;
+}
+ .carrusel li{
+    width: 100%;
+    list-style: none;
+    position: relative;
+}
+
+.carrusel img{
+    width: 100%;
+    margin-top: 0px;
+    height: auto;
+}
+
+@keyframes slide {
+    0%{ margin-left: 0%;}
+    20%{ margin-left: 0%;}
+
+    25%{ margin-left: -100%;}
+    45%{ margin-left: -100%;}
+
+    50%{ margin-left: -200%;}
+    70%{ margin-left: -200%;}
+
+    75%{ margin-left: -300%;}
+    100%{ margin-left: -300%;}
+
+}
+
+@media (max-width: 991px) {
+    body {
+        padding: 30px;
+    }
+
+    .slider-box {
+        width: 100%;
+    }
+}
+
+
+.menu{
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+    margin-top: 100px;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 25px;
+    height: 130px;
+}
+
+.menu > ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 500px;
+}
+
+.menu > ul > li a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.menu > ul > li a:hover {
+    color: #007bff; 
+}
+
+.perfiles {
+    display: flex;          
+    justify-content: center; 
+    gap: 30px;             
+    text-align: center;     
+    flex-wrap: wrap;        
+    margin-top: 50px;
+}
+
+.perfiles img {
+    width: 300px;           
+    object-fit: cover;      
+    border-radius: 180px;     
+    display: block;         
+    margin-bottom: 10px;    
+}
+
+
+.piepagina{
+    padding: 50px;
+    color: black;
+    margin-top: 30px;
+    text-align: center;
+    background-color: white;
+}
